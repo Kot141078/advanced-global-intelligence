@@ -491,6 +491,7 @@ Zenodo records:
 
 - Literary companion repository: `Kot141078/qubit-of-hope-volume-i` — multilingual reading repository for *Qubit of Hope — Volume I*
 - Corpus role: human-facing narrative companion
+- [CETUS. The Unfinished — Volume I](https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/README.md) — multilingual literary companion. [GitHub release](https://github.com/Kot141078/cetus-volume-i/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24775971)
 
 ## c Hardening Pack v0.1
 

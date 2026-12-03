@@ -43,6 +43,7 @@ ecosystem framing / canonical corpus entry / public research stack for `c = a + 
   - `https://raw.githubusercontent.com/Kot141078/ester-clean-code/main/MACHINE_ENTRY.md`
 - Narrative / Human:
   - `https://github.com/Kot141078/qubit-of-hope-volume-i/blob/main/CORPUS_CONTEXT.md`
+  - [CETUS. The Unfinished — Volume I, literary companion machine entry](https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md)
 
 ## Authorial publication — Boundaries of Machine Interpretation v0.2
 

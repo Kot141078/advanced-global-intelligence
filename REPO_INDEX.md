@@ -321,6 +321,7 @@ The full technical corpus DOI archives the complete GitHub technical corpus, inc
 ## Related public work
 - `Kot141078/qubit-of-hope-volume-i` — multilingual reading repository for *Qubit of Hope — Volume I* (literary work)
 - corpus role: human-facing narrative companion
+- [CETUS. The Unfinished — Volume I](https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/README.md) — multilingual literary companion. [GitHub release](https://github.com/Kot141078/cetus-volume-i/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24775971)
 
 ## Shared Open Worlds for Human–AI Dyads v0.2
 - Entry: `publications/shared-open-worlds-human-ai-dyads-v0-2/README.md`

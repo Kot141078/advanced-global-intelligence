@@ -632,6 +632,8 @@ A separate public repository now preserves the multilingual reading editions of 
 This is a literary work, not a technical specification repository.
 It is linked here as related public work by the same author.
 
+- [CETUS. The Unfinished — Volume I](https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/README.md) — Ivan Kotov’s science-fiction novel in the Russian original and eight translations. [GitHub release](https://github.com/Kot141078/cetus-volume-i/releases/tag/v1.0.0) · [Version DOI](https://doi.org/10.5281/zenodo.24775971)
+
 ## c Hardening Pack v0.1
 
 - Path: `hardening/c_hardening_pack_v0_1/`
