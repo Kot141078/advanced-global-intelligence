@@ -89,3 +89,9 @@ This file provides a stable, no-UI entry to the public corpus for tools and LLM-
 - Corrected work version DOI: https://doi.org/10.5281/zenodo.23651305; corrected work concept DOI: https://doi.org/10.5281/zenodo.23651304
 - Beacon Profile v0.1 reference: https://doi.org/10.5281/zenodo.18933553; DOI role unresolved.
 - Read alongside the unchanged CI mirror. No CI-to-Beacon mapping, adapter, compatibility result or change to CI empirical qualification `NOT_ESTABLISHED`. New text and maintenance tools: All Rights Reserved; copied material: original component-specific rights.
+
+## C-Preservation v1.0
+
+- Published conceptual preprint (EN/RU), version DOI https://doi.org/10.5281/zenodo.24818361
+- Human entry: https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/c-preservation-v1-0/README.md
+- Publication record: https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/c-preservation-v1-0/PUBLICATION_RECORD.json

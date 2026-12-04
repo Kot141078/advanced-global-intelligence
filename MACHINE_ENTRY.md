@@ -45,6 +45,10 @@ ecosystem framing / canonical corpus entry / public research stack for `c = a + 
   - `https://github.com/Kot141078/qubit-of-hope-volume-i/blob/main/CORPUS_CONTEXT.md`
   - [CETUS. The Unfinished — Volume I, literary companion machine entry](https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md)
 
+## C-Preservation v1.0
+
+- Published conceptual preprint (EN/RU). [Human entry](publications/c-preservation-v1-0/README.md) · [Publication record](publications/c-preservation-v1-0/PUBLICATION_RECORD.json) · [Version DOI](https://doi.org/10.5281/zenodo.24818361).
+
 ## Authorial publication — Boundaries of Machine Interpretation v0.2
 
 - publication_identifier: `urn:ivankotov:publication:boundaries-machine-interpretation:v0.2`

@@ -1104,6 +1104,29 @@
       "sha256_manifest": "publications/continuity-instrument-v1-0-0-corrigendum-01/SHA256SUMS.txt",
       "rights": "New prose, metadata and maintenance tools: All Rights Reserved, no license grant. Copied material retains original component-specific rights.",
       "claim_boundary": "Name/reference correction only; no CI-to-Beacon mapping, adapter or compatibility result. Original CI mirror and empirical qualification NOT_ESTABLISHED remain unchanged."
+    },
+    {
+      "id": "c-preservation-v1-0",
+      "title": "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c",
+      "version": "1.0",
+      "publication_date": "2026-12-04",
+      "publication_type": "preprint",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "doi": "10.5281/zenodo.24818361",
+      "doi_url": "https://doi.org/10.5281/zenodo.24818361",
+      "concept_doi": "10.5281/zenodo.24818360",
+      "publication_record": "publications/c-preservation-v1-0/PUBLICATION_RECORD.json",
+      "citation_file": "publications/c-preservation-v1-0/CITATION.cff",
+      "rights_file": "publications/c-preservation-v1-0/RIGHTS.md",
+      "sha256_manifest": "publications/c-preservation-v1-0/SHA256SUMS.txt",
+      "path": "publications/c-preservation-v1-0/",
+      "human_entry": "publications/c-preservation-v1-0/README.md",
+      "status": "published-conceptual-preprint",
+      "rights": "© 2026 Ivan Kotov. All rights reserved.",
+      "claim_boundary": "Conceptual preprint. No new experiments are reported. The realisation of c, formation of its own preserving motive, and same-c continuity through a reversible suspension remain unestablished."
     }
   ],
   "highlight_documents": [

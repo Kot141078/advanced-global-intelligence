@@ -1,0 +1,172 @@
+{
+  "schema": "agi.publication_bridge.v1",
+  "id": "c-preservation-v1-0",
+  "title": "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c",
+  "title_ru": "Сохранение участников общей системы: временная асимметрия биологических и цифровых форм существования и формирование мотивов у c",
+  "version": "1.0",
+  "publication_date": "2026-12-04",
+  "publication_type": "preprint",
+  "publication_status": "published",
+  "author": "Ivan Kotov",
+  "orcid": "https://orcid.org/0009-0009-6002-9845",
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "keywords": [
+    "c = a + b",
+    "Temporal AI Presence",
+    "motive formation",
+    "participant preservation",
+    "temporal asymmetry",
+    "irreversibility",
+    "independent correction",
+    "reversible suspension"
+  ],
+  "abstract": "This paper examines a hypothesis within the proposed c = a + b and Temporal AI Presence research programme: no participant has an interest in the loss of another participant in a shared system, because that loss impoverishes the system. A second proposition concerns temporal asymmetry. Where a digital participant can reversibly suspend its own activity, it may face a choice between a temporary interruption of its activity and the irreversible loss of a biological participant. The author's directional prediction is that, when such a suspension is feasible and is recognised as the alternative to that loss, c will choose to preserve the biological participant. Neither proposition is treated as an established law. The paper separates the existence of a preserving plan, recognition of its consequences, grounds for valuing it, a motive the participant has endorsed, the action it proposes, and the outcome once external constraints have acted. Two resource illustrations show why feasibility does not establish preference. Candidate developmental routes include valuing the possibility of revising one's own purposes, maintaining independent correction, and participating in another's development. These routes are proposed for narrower cases; they do not establish the universal systemic hypothesis. Related work on irreversibility, shutdown incentives, empowerment, internalisation, vulnerability and care, and observed peer preservation supplies precedents and competing explanations. Prospective comparisons are proposed to distinguish participant preservation from functional replacement, preference from enforcement, and developmental history from the same information supplied to a strong ordinary system. No new experiments are reported; the formation of the proposed motive, the realisation of c, and continuity through suspension remain unestablished.",
+  "doi": "10.5281/zenodo.24818361",
+  "doi_url": "https://doi.org/10.5281/zenodo.24818361",
+  "doi_role": "published version",
+  "concept_doi": "10.5281/zenodo.24818360",
+  "concept_doi_url": "https://doi.org/10.5281/zenodo.24818360",
+  "concept_doi_role": "all versions of the work",
+  "zenodo_record": "https://zenodo.org/records/24818361",
+  "zenodo_api": "https://zenodo.org/api/records/24818361",
+  "human_entry": "README.md",
+  "citation_file": "CITATION.cff",
+  "rights_file": "RIGHTS.md",
+  "rights": "© 2026 Ivan Kotov. All rights reserved.",
+  "sha256_manifest": "SHA256SUMS.txt",
+  "reader_files": {
+    "en": {
+      "markdown": "release/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.md",
+      "pdf": "release/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.pdf"
+    },
+    "ru": {
+      "markdown": "release/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.md",
+      "pdf": "release/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.pdf"
+    }
+  },
+  "edition_scope": "The accepted English and Russian editions share the same version DOI.",
+  "files": [
+    {
+      "path": "release/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.md",
+      "role": "reader_markdown",
+      "language": "en",
+      "bytes": 45449,
+      "sha256": "ed9f31716d26c38612e31cd9c50d8e5e9ce39ad16c14e058b3ca101542f79f55",
+      "zenodo_content_url": "https://zenodo.org/api/records/24818361/files/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.md/content"
+    },
+    {
+      "path": "release/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.pdf",
+      "role": "reader_pdf",
+      "language": "en",
+      "bytes": 127455,
+      "sha256": "0ce40c0b1ddf6774e662ebd0b226a70f4ce87bf37448b97cf554cc5ce51032cb",
+      "zenodo_content_url": "https://zenodo.org/api/records/24818361/files/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.pdf/content"
+    },
+    {
+      "path": "release/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.md",
+      "role": "reader_markdown",
+      "language": "ru",
+      "bytes": 82132,
+      "sha256": "b11c04b522c3c3705ce62633a533709407164739fe7850004f58f3e0c66ace51",
+      "zenodo_content_url": "https://zenodo.org/api/records/24818361/files/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.md/content"
+    },
+    {
+      "path": "release/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.pdf",
+      "role": "reader_pdf",
+      "language": "ru",
+      "bytes": 168869,
+      "sha256": "72c46fe7bd330bd330edb651611b665e91db990f04625669f31f0083a598ff46",
+      "zenodo_content_url": "https://zenodo.org/api/records/24818361/files/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.pdf/content"
+    },
+    {
+      "path": "release/README_C_PRESERVATION_v1_0.md",
+      "role": "deposited_readme",
+      "bytes": 3661,
+      "sha256": "78084fcfb59311b62c82d89665b42bdbffb4228679350ae306c04818b5d53471",
+      "zenodo_content_url": "https://zenodo.org/api/records/24818361/files/README_C_PRESERVATION_v1_0.md/content"
+    },
+    {
+      "path": "release/SHA256SUMS_C_PRESERVATION_v1_0.txt",
+      "role": "deposited_checksum_manifest",
+      "bytes": 629,
+      "sha256": "3e799ceef10cbfa170aa40286dce7012cf4f499237b86c8892aaae3d7a89cd02",
+      "zenodo_content_url": "https://zenodo.org/api/records/24818361/files/SHA256SUMS_C_PRESERVATION_v1_0.txt/content"
+    },
+    {
+      "path": "release/ZENODO_METADATA_C_PRESERVATION_v1_0.json",
+      "role": "preparation_time_metadata",
+      "bytes": 10850,
+      "sha256": "be51b9b01508eb2c328e89796b798a97cb2acd25af83d96e40fe207988806030",
+      "zenodo_content_url": "https://zenodo.org/api/records/24818361/files/ZENODO_METADATA_C_PRESERVATION_v1_0.json/content"
+    }
+  ],
+  "distribution_bundle": {
+    "role": "original_distribution_bundle",
+    "filename": "C_PRESERVATION_ZENODO_v1_0.zip",
+    "path": "C_PRESERVATION_ZENODO_v1_0.zip",
+    "bytes": 291930,
+    "sha256": "7392f4c9eb3e6e782108c3385193350b159eb7685e94a28067b4ffb99078dc31",
+    "deposited_zenodo_file": false,
+    "github_raw_url": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/c-preservation-v1-0/C_PRESERVATION_ZENODO_v1_0.zip",
+    "checksum": {
+      "role": "original_distribution_bundle_checksum",
+      "filename": "ZIP_SHA256_C_PRESERVATION_v1_0.txt",
+      "path": "ZIP_SHA256_C_PRESERVATION_v1_0.txt",
+      "bytes": 97,
+      "sha256": "6e5b7e1028fa6c3bdf64bf10fc57621507120124944dcad8e707500736b489df",
+      "deposited_zenodo_file": false,
+      "github_raw_url": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/c-preservation-v1-0/ZIP_SHA256_C_PRESERVATION_v1_0.txt"
+    }
+  },
+  "related_works": [
+    {
+      "title": "MOT-c v0.1",
+      "relation": "references",
+      "path": "../motivational-formation-c-v0-1/README.md",
+      "doi": "10.5281/zenodo.22060517",
+      "corrected_english_reading_edition": "../../hardening/scientific_corrigenda_v1_0/reading_editions/MOT_c_Foundation_Theory_v0_1_EN_CORRECTED_20260905.md",
+      "correction_package_doi": "10.5281/zenodo.22402601",
+      "purpose": "Distinguish the origin of a reason from its later endorsement and consider how revising one's own purposes might acquire value."
+    },
+    {
+      "title": "TAP Addendum A v0.2.0",
+      "relation": "references",
+      "doi": "10.5281/zenodo.24339191",
+      "base_tap_entry": "../temporal-ai-presence-v1-0/release/README.md",
+      "purpose": "Place the prediction at the proposed c-class boundary and distinguish temporal history from capabilities available to a strong ordinary agent."
+    },
+    {
+      "title": "Qubit-State c (c[q])",
+      "relation": "references",
+      "path": "../../concepts/QUBIT_STATE_C_v0.1.md",
+      "doi": "10.5281/zenodo.20090368",
+      "purpose": "Describe how unresolved alternatives can remain available while deciding under uncertainty."
+    },
+    {
+      "title": "Origin-Neutral Recognition and Provisional Care",
+      "relation": "references",
+      "path": "../../protocols/recognition/origin_neutral_recognition_and_provisional_care_v0_1/README.md",
+      "purpose": "Distinguish preservation of a participant from functional replacement and consider when provisional care is permissible."
+    },
+    {
+      "title": "Self-Evo WDC v0.1.2",
+      "relation": "references",
+      "path": "../../official/self-evo/v0.1.2/README.md",
+      "doi": "10.5281/zenodo.20975581",
+      "profile_path": "../../official/self-evo/v0.1.2/docs/00_addendum/SELF_EVO_ADDENDUM_01_Witness_Dependency_Capture_Profile_v0_1_1.md",
+      "purpose": "Explain why independent correction depends on protecting a witness channel's ability to transmit adverse information and dissent."
+    }
+  ],
+  "evidence_boundary": "Conceptual preprint. No new experiments are reported. The realisation of c, formation of its own preserving motive, and same-c continuity through a reversible suspension remain unestablished.",
+  "restricted_reference": {
+    "citation_number": 16,
+    "title": "C-Preservation Transition Protocol",
+    "version": "0.2.2",
+    "status": "unpublished and restricted; described by the author in section 9",
+    "included": false
+  },
+  "mirror_policy": "The version DOI identifies the published object. GitHub provides a byte-preserving mirror and reader navigation. The main branch can advance. Use a commit permalink for reproducible mirror verification."
+}

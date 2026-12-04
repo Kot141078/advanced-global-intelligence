@@ -1,0 +1,11 @@
+# Use LF for the mirror's own text files and preserve all deposited bytes.
+/*.md text eol=lf
+/*.json text eol=lf
+/CITATION.cff text eol=lf
+/SHA256SUMS.txt text eol=lf
+/.gitattributes text eol=lf
+release/** -text
+release/**/*.md whitespace=-blank-at-eol
+release/README_C_PRESERVATION_v1_0.md whitespace=-blank-at-eol,-blank-at-eof
+C_PRESERVATION_ZENODO_v1_0.zip -text -diff
+ZIP_SHA256_C_PRESERVATION_v1_0.txt -text

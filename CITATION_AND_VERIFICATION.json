@@ -373,6 +373,35 @@
         "Preserve the original CI evidence ceiling; the correction supplies no CI-to-Beacon mapping, adapter or compatibility result.",
         "Read RIGHTS.md: new text, metadata and maintenance tools are All Rights Reserved; copied material retains original component-specific rights."
       ]
+    },
+    {
+      "id": "c-preservation-v1-0",
+      "title": "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c",
+      "version": "1.0",
+      "publication_date": "2026-12-04",
+      "publication_type": "preprint",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "doi": "10.5281/zenodo.24818361",
+      "doi_url": "https://doi.org/10.5281/zenodo.24818361",
+      "concept_doi": "10.5281/zenodo.24818360",
+      "publication_record": "publications/c-preservation-v1-0/PUBLICATION_RECORD.json",
+      "citation_file": "publications/c-preservation-v1-0/CITATION.cff",
+      "rights_file": "publications/c-preservation-v1-0/RIGHTS.md",
+      "sha256_manifest": "publications/c-preservation-v1-0/SHA256SUMS.txt",
+      "package_root": "publications/c-preservation-v1-0/",
+      "entry": "publications/c-preservation-v1-0/README.md",
+      "license": "© 2026 Ivan Kotov. All rights reserved.",
+      "zenodo_record_url": "https://zenodo.org/records/24818361",
+      "release_status": "published",
+      "source_archive": "publications/c-preservation-v1-0/C_PRESERVATION_ZENODO_v1_0.zip",
+      "source_archive_sha256": "7392f4c9eb3e6e782108c3385193350b159eb7685e94a28067b4ffb99078dc31",
+      "verification_steps": [
+        "Use the version DOI to identify the published preprint in both languages.",
+        "Download files from a GitHub commit permalink and verify the mirror manifest, the deposited manifest and the original ZIP checksum."
+      ]
     }
   ],
   "last_updated": "2026-10-25"
