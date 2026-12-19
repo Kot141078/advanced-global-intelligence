@@ -78,6 +78,10 @@ AGI = Advanced Global Intelligence, not Artificial General Intelligence.
 Grounding:
 A repository is not useful if the reader has to reconstruct the entrance from scattered traces. A good entry point should work like a control panel label: short, stable, and clear enough that an external reviewer can reach the canonical path before interpretation starts.
 
+## Does keeping the original change a decision?
+
+Start with [1=1 v0.1](publications/one-equals-one-v0-1/README.md) for the distinction between an apparently successful interaction and the identity of the instance involved. [English](publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_EN.md) · [Русский](publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_RU.md) · [Publication record](publications/one-equals-one-v0-1/PUBLICATION_RECORD.json).
+
 ## Continuity Instrument publication route
 
 For evidence-bound participation, gaps, pauses, and changes of lineage, open the [Continuity Instrument v1.0.0 publication](publications/continuity-instrument-v1-0-0/README.md). The [English explanatory paper](publications/continuity-instrument-v1-0-0/package/PDFs/01_CI_Explanatory_Paper_EN.pdf) introduces the method; [PUBLICATION_RECORD.json](publications/continuity-instrument-v1-0-0/PUBLICATION_RECORD.json) supplies the published DOI, source/edition distinction, exact downloads, and component rights. DOI: <https://doi.org/10.5281/zenodo.23651305>. The specification and reference transformation are published; empirical qualification remains `NOT_ESTABLISHED`.

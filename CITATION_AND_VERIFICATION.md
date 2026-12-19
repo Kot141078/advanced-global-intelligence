@@ -159,3 +159,11 @@ Beacon Profile v0.1 is referenced by DOI <https://doi.org/10.5281/zenodo.1893355
 Kotov, Ivan (2026). *Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c* (v1.0). Zenodo. <https://doi.org/10.5281/zenodo.24818361>.
 
 The version DOI identifies the published English and Russian editions. From the [package entry](publications/c-preservation-v1-0/README.md), use a GitHub commit permalink to retrieve exact files and check [the mirror manifest](publications/c-preservation-v1-0/SHA256SUMS.txt), [the deposited manifest](publications/c-preservation-v1-0/release/SHA256SUMS_C_PRESERVATION_v1_0.txt), and [the original ZIP checksum](publications/c-preservation-v1-0/ZIP_SHA256_C_PRESERVATION_v1_0.txt). [CITATION.cff](publications/c-preservation-v1-0/CITATION.cff) and [the publication record](publications/c-preservation-v1-0/PUBLICATION_RECORD.json) give the citation and file identities.
+
+## 1=1 · Working paper v0.1
+
+Kotov, I. (2026). *1=1. Does Retaining the Original Instance Matter in Defensive Deception?* (Version 0.1). Working paper. Zenodo. [10.5281/zenodo.25429065](https://doi.org/10.5281/zenodo.25429065).
+
+Both language editions share this version DOI. Use [the concept DOI](https://doi.org/10.5281/zenodo.25429064) for the work across versions. At a fixed commit, verify [the mirror](publications/one-equals-one-v0-1/SHA256SUMS.txt) from the [package directory](publications/one-equals-one-v0-1/README.md), then verify the four documents from the [deposited checksum list](publications/one-equals-one-v0-1/release/SHA256SUMS.txt) inside `release/`.
+
+[Publication record](publications/one-equals-one-v0-1/PUBLICATION_RECORD.json) · [CITATION.cff](publications/one-equals-one-v0-1/CITATION.cff) · [All Rights Reserved](publications/one-equals-one-v0-1/RIGHTS.md).

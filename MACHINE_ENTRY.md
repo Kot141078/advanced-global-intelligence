@@ -45,6 +45,13 @@ ecosystem framing / canonical corpus entry / public research stack for `c = a + 
   - `https://github.com/Kot141078/qubit-of-hope-volume-i/blob/main/CORPUS_CONTEXT.md`
   - [CETUS. The Unfinished — Volume I, literary companion machine entry](https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md)
 
+## 1=1 · Defensive deception · v0.1
+
+- [1=1. Does Retaining the Original Instance Matter in Defensive Deception?](publications/one-equals-one-v0-1/README.md) · Published working paper · EN/RU · 2026-12-19 · All Rights Reserved.
+- [Publication record](publications/one-equals-one-v0-1/PUBLICATION_RECORD.json) · [English Markdown](publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_EN.md) · [Russian Markdown](publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_RU.md) · [File checksums](publications/one-equals-one-v0-1/SHA256SUMS.txt).
+- [Version DOI](https://doi.org/10.5281/zenodo.25429065) · [All versions](https://doi.org/10.5281/zenodo.25429064) · [Cites Enterprise c](https://doi.org/10.5281/zenodo.20334839).
+- The paper proposes two offline studies. It reports no experimental results and makes no claim of operational effectiveness.
+
 ## C-Preservation v1.0
 
 - Published conceptual preprint (EN/RU). [Human entry](publications/c-preservation-v1-0/README.md) · [Publication record](publications/c-preservation-v1-0/PUBLICATION_RECORD.json) · [Version DOI](https://doi.org/10.5281/zenodo.24818361).

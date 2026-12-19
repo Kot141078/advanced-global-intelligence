@@ -1127,6 +1127,30 @@
       "status": "published-conceptual-preprint",
       "rights": "© 2026 Ivan Kotov. All rights reserved.",
       "claim_boundary": "Conceptual preprint. No new experiments are reported. The realisation of c, formation of its own preserving motive, and same-c continuity through a reversible suspension remain unestablished."
+    },
+    {
+      "id": "one-equals-one-v0-1",
+      "title": "1=1. Does Retaining the Original Instance Matter in Defensive Deception?",
+      "version": "0.1",
+      "publication_date": "2026-12-19",
+      "publication_type": "working paper",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "doi": "10.5281/zenodo.25429065",
+      "doi_url": "https://doi.org/10.5281/zenodo.25429065",
+      "concept_doi": "10.5281/zenodo.25429064",
+      "concept_doi_url": "https://doi.org/10.5281/zenodo.25429064",
+      "publication_record": "publications/one-equals-one-v0-1/PUBLICATION_RECORD.json",
+      "citation_file": "publications/one-equals-one-v0-1/CITATION.cff",
+      "rights_file": "publications/one-equals-one-v0-1/RIGHTS.md",
+      "sha256_manifest": "publications/one-equals-one-v0-1/SHA256SUMS.txt",
+      "path": "publications/one-equals-one-v0-1/",
+      "human_entry": "publications/one-equals-one-v0-1/README.md",
+      "status": "published-working-paper",
+      "rights": "© 2026 Ivan Kotov. All Rights Reserved.",
+      "claim_boundary": "The paper proposes two offline studies. It reports no experimental results and makes no claim of operational effectiveness."
     }
   ],
   "highlight_documents": [

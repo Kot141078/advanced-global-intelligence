@@ -1,0 +1,8 @@
+/README.md text eol=lf
+/RIGHTS.md text eol=lf
+/CITATION.cff text eol=lf
+/PUBLICATION_RECORD.json text eol=lf
+/SHA256SUMS.txt text eol=lf
+/.gitattributes text eol=lf
+release/** -text
+release/*.pdf binary

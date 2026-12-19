@@ -41,3 +41,9 @@ The supplement is prepared for GitHub publication; it has no assigned Zenodo DOI
 The entire path `publications/c-preservation-v1-0/**` is excluded from the repository-level MIT grant. The controlling [RIGHTS.md](publications/c-preservation-v1-0/RIGHTS.md) applies to the published files, original distribution bundle, and GitHub package files.
 
 © 2026 Ivan Kotov. All rights reserved. Public access through [Zenodo](https://doi.org/10.5281/zenodo.24818361) or GitHub grants no additional license.
+
+## 1=1 · Defensive deception v0.1
+
+The repository MIT license excludes the entire `publications/one-equals-one-v0-1/**` directory. The [package rights notice](publications/one-equals-one-v0-1/RIGHTS.md) covers the five [Zenodo](https://doi.org/10.5281/zenodo.25429065) files and the accompanying GitHub files.
+
+© 2026 Ivan Kotov. All Rights Reserved.

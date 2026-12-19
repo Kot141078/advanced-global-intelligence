@@ -4,6 +4,7 @@ This repository presents AGI as **Advanced Global Intelligence** —
 a distributed, plural, cybernetic ecosystem.
 
 Start here:
+- [1=1 v0.1](publications/one-equals-one-v0-1/README.md) · Defensive deception, instance identity and permission. [English](publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_EN.md) · [Русский](publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_RU.md) · [Version DOI](https://doi.org/10.5281/zenodo.25429065).
 - **Continuity Instrument (CI) v1.0.0** — [published package, seven PDFs, original sources, and exact ZIP](publications/continuity-instrument-v1-0-0/README.md); [version DOI](https://doi.org/10.5281/zenodo.23651305); English academic edition `academic-pdf-2` with Russian supplement. Deterministic JSON-to-profile reference transformation; empirical qualification remains `NOT_ESTABLISHED`. Component-specific rights apply.
 - **Read with [Corrigendum 01: BACON → Beacon](publications/continuity-instrument-v1-0-0-corrigendum-01/README.md).** This separate correction supplement was published on 20 November 2026 ([DOI 10.5281/zenodo.24337031](https://doi.org/10.5281/zenodo.24337031), v1.0; Technical note). The original CI mirror and its evidence status are preserved; the correction supplies no CI-to-Beacon mapping, adapter or compatibility result.
 - Human root entry: `START_HERE.md`

@@ -90,6 +90,17 @@ This file provides a stable, no-UI entry to the public corpus for tools and LLM-
 - Beacon Profile v0.1 reference: https://doi.org/10.5281/zenodo.18933553; DOI role unresolved.
 - Read alongside the unchanged CI mirror. No CI-to-Beacon mapping, adapter, compatibility result or change to CI empirical qualification `NOT_ESTABLISHED`. New text and maintenance tools: All Rights Reserved; copied material: original component-specific rights.
 
+## 1=1. Does Retaining the Original Instance Matter in Defensive Deception?
+
+- Working paper v0.1 (EN/RU), 2026-12-19. All Rights Reserved. The paper proposes two offline studies. It reports no experimental results and makes no claim of operational effectiveness.
+- Version DOI: https://doi.org/10.5281/zenodo.25429065
+- All versions: https://doi.org/10.5281/zenodo.25429064
+- Human entry: https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/one-equals-one-v0-1/README.md
+- Publication record: https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/one-equals-one-v0-1/PUBLICATION_RECORD.json
+- English Markdown: https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_EN.md
+- Russian Markdown: https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_RU.md
+- Mirror checksums: https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/main/publications/one-equals-one-v0-1/SHA256SUMS.txt
+
 ## C-Preservation v1.0
 
 - Published conceptual preprint (EN/RU), version DOI https://doi.org/10.5281/zenodo.24818361
